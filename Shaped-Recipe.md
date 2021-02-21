@@ -1,4 +1,3 @@
-# __Shapeless Recipe__
 ## Initialisation
 ```java
 CustomShapelessRecipe recipe = new CustomShapelessRecipe(resultat, plugin);
@@ -67,3 +66,7 @@ Retourne un dictionnaire avec comme clés les caractères et comme valeurs les i
 recipe.getResult();
 ```
 Retourne l'ItemStack correspondant au résultat.
+## Activaction du craft
+```java
+recipe.register();
+```
